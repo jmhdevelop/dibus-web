@@ -25,6 +25,12 @@ for carpeta, lang in CARPETA.items():
     for fichero, tipo in TIPO.items():
         if (ROOT / carpeta / fichero).exists():
             PAGES[carpeta + fichero] = (lang, tipo)
+# Láminas para imprimir (solo es y en): el ct lleva el nombre de la página, no «portada».
+for _r, _l, _t in (("laminas/mandalas-para-colorear.html", "es", "laminas-mandalas"),
+                   ("laminas/vitrales-para-colorear.html", "es", "laminas-vitrales"),
+                   ("en/printables/mandala-coloring-pages.html", "en", "printables-mandalas"),
+                   ("en/printables/stained-glass-coloring-pages.html", "en", "printables-vitrales")):
+    PAGES[_r] = (_l, _t)
 
 TOKENS = re.compile(
     r'(?P<nav><header class="nav")|(?P<navend></header>)|(?P<hero><section class="hero")'
