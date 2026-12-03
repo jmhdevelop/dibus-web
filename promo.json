@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "ninguna",
+  "active": false,
+  "start": "2026-12-01T00:00:00Z",
+  "end": "2026-12-02T00:00:00Z",
+  "product": "tech.softapp.dibu.magia",
+  "redeemURL": "https://apps.apple.com/redeem?ctx=offercodes&id=6807736269",
+  "texts": {}
+}
